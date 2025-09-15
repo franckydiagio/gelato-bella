@@ -117,6 +117,7 @@ const Produits = () => {
               Sorbets fruits <FaArrowRight /> compositions de mangues fraîches,
               citron bio, fraise gariguette.
             </p>
+            <h4>Prix: $300/50prs</h4>
           </div>
         </div>
 
@@ -128,6 +129,7 @@ const Produits = () => {
               Glace artisanales <FaArrowRight /> compositions de vanille, de
               chocolat et de noix
             </p>
+            <h4>Prix: $5/pers</h4>
           </div>
         </div>
 
@@ -138,6 +140,7 @@ const Produits = () => {
             <p>
               Glace artisanales <FaArrowRight /> Glace Lavande, vanille
             </p>
+            <h4>Prix: $12/pers</h4>
           </div>
         </div>
 
@@ -149,6 +152,7 @@ const Produits = () => {
               Parfums saisonniers et créations ephémères. <FaArrowRight />{" "}
               compositions: Lavande, vanille.
             </p>
+            <h4>Prix: $20/pers</h4>
           </div>
         </div>
       </div>

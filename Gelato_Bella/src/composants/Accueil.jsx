@@ -107,8 +107,8 @@ const Accueil = () => {
       <Separator id="accueil"></Separator>
       <AContainer>
         <motion.div
-          initial={{ x: -150, opacity: 0 }}
-          whileInView={{ x: 0, opacity: 1 }}
+          initial={{ rotate: 45, opacity: 0 }}
+          whileInView={{ rotate: 0, opacity: 1 }}
           transition={{ duration: 0.5 }}
           className="section__text"
         >
@@ -129,9 +129,9 @@ const Accueil = () => {
         </motion.div>
 
         <motion.div
-          initial={{ x: 150, opacity: 0 }}
-          whileInView={{ x: 0, opacity: 1 }}
-          transition={{ duration: 0.5 }}
+          initial={{ scale: 0.5, opacity: 0 }}
+          whileInView={{ scale: 1, opacity: 1 }}
+          transition={{ duration: 1 }}
           className="section__image"
         >
           <img src={creme_glace} alt="" />
